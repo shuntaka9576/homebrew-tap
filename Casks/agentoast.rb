@@ -1,8 +1,8 @@
 cask "agentoast" do
-  version "0.52.0"
-  sha256 "1dc9d891f3caa973e83aef6a4aeb1a0e131efc1d6c5803875e977d0b1ee12440"
+  version "0.53.0"
+  sha256 "37f0c6c175b22ce3971465419635a18e4cad79230e8ef263df811ddbcf593a71"
 
-  url "https://github.com/shuntaka9576/agentoast/releases/download/v0.52.0/Agentoast_0.52.0_aarch64.dmg"
+  url "https://github.com/shuntaka9576/agentoast/releases/download/v0.53.0/Agentoast_0.53.0_aarch64.dmg"
   name "Agentoast"
   desc "macOS menu bar notification app for AI coding agents"
   homepage "https://github.com/shuntaka9576/agentoast"
